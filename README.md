@@ -192,4 +192,4 @@ Depending on the request:
 
 ---
 
-**Version:** 1.0 | **Last Updated:** 2024 | **Maintained by:** [Your Name] | Amanam Teaches
+**Version:** 1.0 | **Last Updated:** 2024 | **Maintained by:** Amanamabasi | Amanam Teaches
